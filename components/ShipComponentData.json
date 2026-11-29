@@ -1,0 +1,10 @@
+{
+    "struct_name": "ShipComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x08",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x00", "name": "loadout_countdown_time", "type": "Float"},
+        {"offset": "0x04", "name": "dropin_countdown_time", "type": "Float"}
+    ]
+}

@@ -1,0 +1,33 @@
+{
+    "struct_name": "GameModeComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x4C",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x00", "name": "unknown_000", "type": "Float"},
+        {"offset": "0x04", "name": "reinforce_time", "type": "Float"},
+        {"offset": "0x08", "name": "unknown_008", "type": "Integer"},
+        {"offset": "0x0C", "name": "solo_reinforce_time", "type": "Float"},
+        {"offset": "0x10", "name": "extra_reinforce_time_per_death_team", "type": "Float"},
+        {"offset": "0x14", "name": "extra_reinforce_time_per_death_self", "type": "Float"},
+        {"offset": "0x18", "name": "extra_reinforce_time_per_minute", "type": "Float"},
+        {"offset": "0x1C", "name": "life_regen_time", "type": "Float"},
+        {"offset": "0x20", "name": "immediate_extraction", "type": "Byte", "boolean": true},
+        {"offset": "0x21", "name": "regular_extraction_on_mission_end", "type": "Byte", "boolean": true},
+        {"offset": "0x22", "name": "regular_extraction_on_mission_fail", "type": "Byte", "boolean": true},
+        {"offset": "0x23", "name": "trigger_extraction_when_timer_runs_out", "type": "Byte", "boolean": true},
+        {"offset": "0x24", "name": "unknown_024", "type": "Float"},
+        {"offset": "0x28", "name": "map_size_override", "type": "Float"},
+        {"offset": "0x2C", "name": "unknown_02C", "type": "Byte", "boolean": true},
+        {"offset": "0x2D", "name": "unknown_02D", "type": "Byte", "boolean": true},
+        {"offset": "0x2E", "name": "unknown_02E", "type": "Byte", "boolean": true},
+        {"offset": "0x2F", "name": "unknown_02F", "type": "Byte", "boolean": true},
+        {"offset": "0x30", "name": "unknown_030", "type": "Float"},
+        {"offset": "0x34", "name": "unknown_034", "type": "Float"},
+        {"offset": "0x38", "name": "unknown_038", "type": "Integer"},
+        {"offset": "0x3C", "name": "unknown_03C", "type": "Integer"},
+        {"offset": "0x40", "name": "unknown_040", "type": "Integer"},
+        {"offset": "0x44", "name": "unknown_044", "type": "Integer"},
+        {"offset": "0x48", "name": "unknown_048", "type": "Integer"}
+    ]
+}

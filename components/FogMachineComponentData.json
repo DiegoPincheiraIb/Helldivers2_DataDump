@@ -1,0 +1,20 @@
+{
+    "struct_name": "FogMachineComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x28",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "density", "type": "Float"},
+        {"offset": "0x004", "name": "height", "type": "Float"},
+        {"offset": "0x008", "name": "falloff", "type": "Float"},
+        {"offset": "0x00C", "name": "albedo_lerp", "type": "Float"},
+        {"offset": "0x010", "name": "dustiness", "type": "Float"},
+        {"offset": "0x014", "name": "scale", "type": "Float"},
+        {"offset": "0x018", "name": "color", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+            {"offset": "0x000", "name": "x", "type": "Float"},
+            {"offset": "0x004", "name": "y", "type": "Float"},
+            {"offset": "0x008", "name": "z", "type": "Float"}
+        ]},
+        {"offset": "0x024", "name": "fade_time", "type": "Float"}
+    ]
+}

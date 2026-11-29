@@ -1,0 +1,15 @@
+{
+    "struct_name": "ObjectiveEncounterTriggerComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x54",
+    "entity_names": "UIDComponentData",
+    "payload_trailer": "00000000",
+    "struct_fields": [
+        {"offset": "0x00", "name": "encounter_on_time_per_difficulty", "type": "Float[10]"},
+        {"offset": "0x28", "name": "encounter_off_time_per_difficulty", "type": "Float[10]"},
+        {"offset": "0x50", "name": "continue_on_completion", "type": "Byte", "boolean": true},
+        {"offset": "0x51", "name": "continue_after_mission_time", "type": "Byte", "boolean": true},
+        {"offset": "0x52", "name": "unknown_052", "type": "Byte", "boolean": true},
+        {"offset": "0x53", "name": "unknown_053", "type": "Byte", "boolean": true}
+    ]
+}

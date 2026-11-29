@@ -1,0 +1,32 @@
+{
+    "struct_name": "ShipCustomizationComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x3030",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {
+            "offset": "0x000",
+            "name": "mesh_progression_tracks",
+            "type": "Array[6]",
+            "stride": "0x808",
+            "nested_fields": [
+                {
+                    "offset": "0x000",
+                    "name": "entries",
+                    "type": "Array[64]",
+                    "stride": "0x20",
+                    "nested_fields": [
+                        {"offset": "0x00", "name": "package", "type": "Qword"},
+                        {"offset": "0x08", "name": "unit_path", "type": "Qword"},
+                        {"offset": "0x10", "name": "max_level", "type": "Integer"},
+                        {"offset": "0x14", "name": "min_level", "type": "Integer"},
+                        {"offset": "0x18", "name": "attachment_node", "type": "Integer"},
+                        {"offset": "0x1C", "name": "unknown_01C", "type": "Integer"}
+                    ]
+                },
+                {"offset": "0x800", "name": "progression_package_id", "type": "Integer"},
+                {"offset": "0x804", "name": "unknown_804", "type": "Integer"}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "struct_name": "DrownableComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x40",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x00", "name": "drown_enter_node", "type": "Integer"},
+        {"offset": "0x04", "name": "drown_enter_offset", "type": "Float"},
+        {"offset": "0x08", "name": "drown_float_surface_offset", "type": "Float"},
+        {"offset": "0x0C", "name": "drown_time", "type": "Float"},
+        {"offset": "0x10", "name": "drown_recovery_multiplier", "type": "Float"},
+        {"offset": "0x14", "name": "drown_callout_delay", "type": "Float"},
+        {"offset": "0x18", "name": "slow_while_submerged", "type": "Byte", "boolean": true},
+        {"offset": "0x19", "name": "slow_while_drowning", "type": "Byte", "boolean": true},
+        {"offset": "0x1A", "name": "should_die", "type": "Byte", "boolean": true},
+        {"offset": "0x1B", "name": "unknown_01B", "type": "Byte", "boolean": true},
+        {"offset": "0x1C", "name": "slow_strength", "type": "Float"},
+        {"offset": "0x20", "name": "buoyancy_loss", "type": "Float"},
+        {"offset": "0x24", "name": "slow_depth_start", "type": "Float"},
+        {"offset": "0x28", "name": "slow_depth_max", "type": "Float"},
+        {"offset": "0x2C", "name": "slow_base_nodes", "type": "Integer[4]"},
+        {"offset": "0x3C", "name": "should_float", "type": "Byte", "boolean": true},
+        {"offset": "0x3D", "name": "unknown_03D", "type": "Byte", "boolean": true},
+        {"offset": "0x3E", "name": "unknown_03E", "type": "Byte", "boolean": true},
+        {"offset": "0x3F", "name": "unknown_03F", "type": "Byte", "boolean": true}
+    ]
+}

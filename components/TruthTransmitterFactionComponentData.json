@@ -1,0 +1,23 @@
+{
+    "struct_name": "TruthTransmitterFactionComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x180",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {
+            "offset": "0x00",
+            "name": "unit_materials",
+            "type": "Array[8]",
+            "stride": "0x30",
+            "nested_fields": [
+                {"offset": "0x00", "name": "unit_path", "type": "Qword"},
+                {"offset": "0x08", "name": "bug_screen_material", "type": "Qword"},
+                {"offset": "0x10", "name": "bot_screen_material", "type": "Qword"},
+                {"offset": "0x18", "name": "illuminate_screen_material", "type": "Qword"},
+                {"offset": "0x20", "name": "superearth_screen_material", "type": "Qword"},
+                {"offset": "0x28", "name": "slot_name", "type": "Integer"},
+                {"offset": "0x2C", "name": "unknown_02C", "type": "Integer"}
+            ]
+        }
+    ]
+}

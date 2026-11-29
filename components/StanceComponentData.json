@@ -1,0 +1,122 @@
+{
+    "struct_name": "StanceComponentData",
+    "format": "keyed_table",
+    "struct_size": "0xF0",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "stand", "type": "Struct", "struct_size": "0x50", "nested_fields": [
+            {"offset": "0x000", "name": "sway_move_modifier_scoped", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x008", "name": "sway_move_modifier_thirdperson", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x010", "name": "sway_move_frequency_scoped", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x018", "name": "sway_move_frequency_thirdperson", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x020", "name": "recoil_modifier_scoped", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x028", "name": "recoil_modifier_thirdperson", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x030", "name": "noise", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x038", "name": "visibility", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x040", "name": "animation_event_enter", "type": "Integer"},
+            {"offset": "0x044", "name": "animation_event_exit", "type": "Integer"},
+            {"offset": "0x048", "name": "mover_name", "type": "Integer"},
+            {"offset": "0x04C", "name": "collider_name", "type": "Integer"}
+        ]},
+        {"offset": "0x050", "name": "crouch", "type": "Struct", "struct_size": "0x50", "nested_fields": [
+            {"offset": "0x000", "name": "sway_move_modifier_scoped", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x008", "name": "sway_move_modifier_thirdperson", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x010", "name": "sway_move_frequency_scoped", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x018", "name": "sway_move_frequency_thirdperson", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x020", "name": "recoil_modifier_scoped", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x028", "name": "recoil_modifier_thirdperson", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x030", "name": "noise", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x038", "name": "visibility", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x040", "name": "animation_event_enter", "type": "Integer"},
+            {"offset": "0x044", "name": "animation_event_exit", "type": "Integer"},
+            {"offset": "0x048", "name": "mover_name", "type": "Integer"},
+            {"offset": "0x04C", "name": "collider_name", "type": "Integer"}
+        ]},
+        {"offset": "0x0A0", "name": "prone", "type": "Struct", "struct_size": "0x50", "nested_fields": [
+            {"offset": "0x000", "name": "sway_move_modifier_scoped", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x008", "name": "sway_move_modifier_thirdperson", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x010", "name": "sway_move_frequency_scoped", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x018", "name": "sway_move_frequency_thirdperson", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x020", "name": "recoil_modifier_scoped", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x028", "name": "recoil_modifier_thirdperson", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x030", "name": "noise", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x038", "name": "visibility", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                {"offset": "0x000", "name": "x", "type": "Float"},
+                {"offset": "0x004", "name": "y", "type": "Float"}
+            ]},
+            {"offset": "0x040", "name": "animation_event_enter", "type": "Integer"},
+            {"offset": "0x044", "name": "animation_event_exit", "type": "Integer"},
+            {"offset": "0x048", "name": "mover_name", "type": "Integer"},
+            {"offset": "0x04C", "name": "collider_name", "type": "Integer"}
+        ]}
+    ]
+}

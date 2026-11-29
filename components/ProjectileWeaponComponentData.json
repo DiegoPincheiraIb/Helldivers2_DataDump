@@ -1,0 +1,119 @@
+{
+    "struct_name": "ProjectileWeaponComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x268",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "projectile_type", "type": "ProjectileType"},
+        {"offset": "0x004", "name": "rounds_per_minute", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+            {"offset": "0x00", "name": "x", "type": "Float"},
+            {"offset": "0x04", "name": "y", "type": "Float"},
+            {"offset": "0x08", "name": "z", "type": "Float"}
+        ]},
+        {"offset": "0x010", "name": "zeroing", "type": "Struct", "struct_size": "0x14", "nested_fields": [
+            {"offset": "0x00", "name": "x", "type": "Float"},
+            {"offset": "0x04", "name": "y", "type": "Float"},
+            {"offset": "0x08", "name": "z", "type": "Float"},
+            {"offset": "0x0C", "name": "hipfire", "type": "Float"},
+            {"offset": "0x10", "name": "current_zeroing_slot", "type": "Integer"}
+        ]},
+        {"offset": "0x024", "name": "infinite_ammo", "type": "Byte", "boolean": true},
+        {"offset": "0x028", "name": "projectile_entity", "type": "Qword"},
+        {"offset": "0x030", "name": "firenode_pose_limit", "type": "Float"},
+        {"offset": "0x034", "name": "heat_buildup", "type": "Struct", "struct_size": "0x10", "nested_fields": [
+            {"offset": "0x00", "name": "heat_build_per_shot", "type": "Float"},
+            {"offset": "0x04", "name": "maximum_heat", "type": "Float"},
+            {"offset": "0x08", "name": "heat_bleed_speed", "type": "Float"},
+            {"offset": "0x0C", "name": "heat_bleed_delay", "type": "Float"}
+        ]},
+        {"offset": "0x044", "name": "scale_down_used_fire_node", "type": "Byte", "boolean": true},
+        {"offset": "0x048", "name": "on_round_fired_shakes", "type": "Struct", "struct_size": "0x20", "nested_fields": [
+            {"offset": "0x00", "name": "world_shake_effect", "type": "Qword"},
+            {"offset": "0x08", "name": "local_shake_effect", "type": "Qword"},
+            {"offset": "0x10", "name": "fpv_shake_effect", "type": "Qword"},
+            {"offset": "0x18", "name": "inner_radius", "type": "Float"},
+            {"offset": "0x1C", "name": "outer_radius", "type": "Float"}
+        ]},
+        {"offset": "0x068", "name": "num_low_ammo_rounds", "type": "Integer"},
+        {"offset": "0x06C", "name": "low_ammo_audio_event", "type": "Integer"},
+        {"offset": "0x070", "name": "last_bullet_audio_event", "type": "Integer"},
+        {"offset": "0x074", "name": "last_bullet_owner_vo_event", "type": "Integer"},
+        {"offset": "0x078", "name": "wind_effect_template", "type": "Integer", "enum": "WindEffectTemplate"},
+        {"offset": "0x07C", "name": "speed_multiplier", "type": "Float"},
+        {"offset": "0x080", "name": "damage_addends", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+            {"offset": "0x00", "name": "normal", "type": "Float"},
+            {"offset": "0x04", "name": "durable", "type": "Float"}
+        ]},
+        {"offset": "0x088", "name": "ap_addends", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+            {"offset": "0x00", "name": "normal", "type": "Float"},
+            {"offset": "0x04", "name": "durable", "type": "Float"}
+        ]},
+        {"offset": "0x090", "name": "spinup_time", "type": "Float"},
+        {"offset": "0x094", "name": "rpc_synced_fire_events", "type": "Byte", "boolean": true},
+        {"offset": "0x098", "name": "casing_eject", "type": "Struct", "struct_size": "0x48", "nested_fields": [
+            {"offset": "0x00", "name": "ejection_event", "type": "Integer"},
+            {"offset": "0x04", "name": "unknown_098_004", "type": "Integer"},
+            {"offset": "0x08", "name": "ejection_effect", "type": "Qword"},
+            {"offset": "0x10", "name": "ejection_node", "type": "Integer"},
+            {"offset": "0x14", "name": "unknown_098_014", "type": "Integer"},
+            {"offset": "0x18", "name": "casing_effect", "type": "Qword"},
+            {"offset": "0x20", "name": "casing_node", "type": "Integer[4]"},
+            {"offset": "0x30", "name": "link_effect", "type": "Qword"},
+            {"offset": "0x38", "name": "link_node", "type": "Integer"},
+            {"offset": "0x3C", "name": "casing_impact_type", "type": "SurfaceImpactType"},
+            {"offset": "0x40", "name": "casing_audio_event", "type": "Integer"},
+            {"offset": "0x44", "name": "num_playbacks", "type": "Integer"}
+        ]},
+        {"offset": "0x0E0", "name": "muzzle_flash", "type": "Qword"},
+        {"offset": "0x0E8", "name": "shockwave_type", "type": "SurfaceImpactType"},
+        {"offset": "0x0EC", "name": "use_faint_shockwave", "type": "Byte", "boolean": true},
+        {"offset": "0x0ED", "name": "use_midi_event_system", "type": "Byte", "boolean": true},
+        {"offset": "0x0EE", "name": "unknown_0EE", "type": "Byte", "boolean": true},
+        {"offset": "0x0EF", "name": "unknown_0EF", "type": "Byte", "boolean": true},
+        {"offset": "0x0F0", "name": "midi_timing_randomization", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+            {"offset": "0x00", "name": "x", "type": "Float"},
+            {"offset": "0x04", "name": "y", "type": "Float"}
+        ]},
+        {"offset": "0x0F8", "name": "unknown_0F8", "type": "Integer"},
+        {"offset": "0x0FC", "name": "fire_loop_start_audio_event", "type": "Integer"},
+        {"offset": "0x100", "name": "fire_loop_stop_audio_event", "type": "Integer"},
+        {"offset": "0x104", "name": "fire_single_audio_event", "type": "Integer"},
+        {"offset": "0x108", "name": "fire_all_barrel_audio_event", "type": "Integer"},
+        {"offset": "0x10C", "name": "fire_reflect_audio_event", "type": "Integer"},
+        {"offset": "0x110", "name": "silenced_fire_reflect_audio_event", "type": "Integer"},
+        {"offset": "0x114", "name": "haptics_fire_loop_start_audio_event", "type": "Integer"},
+        {"offset": "0x118", "name": "haptics_fire_loop_stop_audio_event", "type": "Integer"},
+        {"offset": "0x11C", "name": "haptics_fire_single_audio_event", "type": "Integer"},
+        {"offset": "0x120", "name": "fire_loop_camera_shake", "type": "Qword"},
+        {"offset": "0x128", "name": "fire_loop_camera_shake_radius", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+            {"offset": "0x00", "name": "x", "type": "Float"},
+            {"offset": "0x04", "name": "y", "type": "Float"}
+        ]},
+        {"offset": "0x130", "name": "unknown_130", "type": "Array[8]", "stride": "0x1C", "nested_fields": [
+            {"offset": "0x00", "name": "unknown_130_0", "type": "Integer"},
+            {"offset": "0x04", "name": "unknown_130_1", "type": "Integer"},
+            {"offset": "0x08", "name": "unknown_130_2", "type": "Float[5]"}
+        ]},
+        {"offset": "0x210", "name": "silenced_fire_loop_start_audio_event", "type": "Integer"},
+        {"offset": "0x214", "name": "silenced_fire_loop_stop_audio_event", "type": "Integer"},
+        {"offset": "0x218", "name": "silenced_fire_single_audio_event", "type": "Integer"},
+        {"offset": "0x21C", "name": "fire_source_node", "type": "Integer"},
+        {"offset": "0x220", "name": "dry_fire_audio_event", "type": "Integer"},
+        {"offset": "0x224", "name": "dry_fire_repeat_audio_event", "type": "Integer"},
+        {"offset": "0x228", "name": "heat_percentage_material_variable", "type": "Integer"},
+        {"offset": "0x22C", "name": "silenced", "type": "Byte", "boolean": true},
+        {"offset": "0x230", "name": "aim_zeroing_quality", "type": "Integer", "enum": "ProjectileZeroingQuality"},
+        {"offset": "0x234", "name": "casing_eject_disabled_on_fire", "type": "Byte", "boolean": true},
+        {"offset": "0x238", "name": "burst_fire_rate", "type": "Float"},
+        {"offset": "0x23C", "name": "weapon_function_muzzle_velocity", "type": "Float"},
+        {"offset": "0x240", "name": "weapon_function_projectile_type", "type": "ProjectileType"},
+        {"offset": "0x244", "name": "unknown_0244", "type": "Integer"},
+        {"offset": "0x248", "name": "weapon_function_projectile_entity", "type": "Qword"},
+        {"offset": "0x250", "name": "unknown_0250", "type": "Integer"},
+        {"offset": "0x254", "name": "attention_level_drawn_by_shot", "type": "Integer", "enum": "AttentionLevel"},
+        {"offset": "0x258", "name": "unknown_0258", "type": "Integer"},
+        {"offset": "0x25C", "name": "unknown_025C", "type": "Integer"},
+        {"offset": "0x260", "name": "unknown_0260", "type": "Integer"},
+        {"offset": "0x264", "name": "unknown_0264", "type": "Integer"}
+    ]
+}

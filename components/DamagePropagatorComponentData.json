@@ -1,0 +1,9 @@
+{
+    "struct_name": "DamagePropagatorComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x04",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "propagation_strategy", "type": "Integer", "enum": "DamagePropagationStrategy"}
+    ]
+}

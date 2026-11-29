@@ -1,0 +1,12 @@
+{
+    "struct_name": "GuardForceComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x10",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "points_override", "type": "Float"},
+        {"offset": "0x004", "name": "points_multiplier", "type": "Float"},
+        {"offset": "0x008", "name": "race", "type": "RaceType"},
+        {"offset": "0x00C", "name": "npc_type", "type": "NpcType"}
+    ]
+}

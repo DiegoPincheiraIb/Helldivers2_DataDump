@@ -1,0 +1,21 @@
+{
+    "struct_name": "ObjectiveShellComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x20",
+    "entity_names": "UIDComponentData",
+    "known_matches": "compdata_matches",
+    "struct_fields": [
+        {"offset": "0x00", "name": "projectile_type", "type": "ProjectileType"},
+        {
+            "offset": "0x04", "name": "shell_material_color", "type": "Struct", "struct_size": "0x0C",
+            "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]
+        },
+        {"offset": "0x10", "name": "ammo_projectile_key", "type": "Integer"},
+        {"offset": "0x14", "name": "unknown_014", "type": "Integer"},
+        {"offset": "0x18", "name": "shell_icon", "type": "Qword"}
+    ]
+}

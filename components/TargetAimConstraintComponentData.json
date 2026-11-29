@@ -1,0 +1,43 @@
+{
+    "struct_name": "TargetAimConstraintComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x68",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x00", "name": "aim_node", "type": "Integer"},
+        {"offset": "0x04", "name": "aim", "type": "Struct", "struct_size": "0x1C", "nested_fields": [
+            {"offset": "0x00", "name": "variable_name", "type": "Integer"},
+            {"offset": "0x04", "name": "pitch_animation_variable_name", "type": "Integer"},
+            {"offset": "0x08", "name": "yaw_animation_variable_name", "type": "Integer"},
+            {"offset": "0x0C", "name": "interpolation_speed", "type": "Float"},
+            {"offset": "0x10", "name": "max_horizontal_look_angle", "type": "Float"},
+            {"offset": "0x14", "name": "max_up_look_angle", "type": "Float"},
+            {"offset": "0x18", "name": "max_down_look_angle", "type": "Float"}
+        ]},
+        {"offset": "0x20", "name": "facing", "type": "Struct", "struct_size": "0x1C", "nested_fields": [
+            {"offset": "0x00", "name": "variable_name", "type": "Integer"},
+            {"offset": "0x04", "name": "pitch_animation_variable_name", "type": "Integer"},
+            {"offset": "0x08", "name": "yaw_animation_variable_name", "type": "Integer"},
+            {"offset": "0x0C", "name": "interpolation_speed", "type": "Float"},
+            {"offset": "0x10", "name": "max_horizontal_look_angle", "type": "Float"},
+            {"offset": "0x14", "name": "max_up_look_angle", "type": "Float"},
+            {"offset": "0x18", "name": "max_down_look_angle", "type": "Float"}
+        ]},
+        {"offset": "0x3C", "name": "recoil", "type": "Struct", "struct_size": "0x1C", "nested_fields": [
+            {"offset": "0x00", "name": "variable_name", "type": "Integer"},
+            {"offset": "0x04", "name": "pitch_animation_variable_name", "type": "Integer"},
+            {"offset": "0x08", "name": "yaw_animation_variable_name", "type": "Integer"},
+            {"offset": "0x0C", "name": "interpolation_speed", "type": "Float"},
+            {"offset": "0x10", "name": "max_horizontal_look_angle", "type": "Float"},
+            {"offset": "0x14", "name": "max_up_look_angle", "type": "Float"},
+            {"offset": "0x18", "name": "max_down_look_angle", "type": "Float"}
+        ]},
+        {"offset": "0x58", "name": "aim_constraint_parent", "type": "Integer"},
+        {"offset": "0x5C", "name": "lose_target_look_angle", "type": "Float"},
+        {"offset": "0x60", "name": "lose_target_time", "type": "Float"},
+        {"offset": "0x64", "name": "treat_as_direction", "type": "Byte", "boolean": true},
+        {"offset": "0x65", "name": "unknown_065", "type": "Byte", "boolean": true},
+        {"offset": "0x66", "name": "unknown_066", "type": "Byte", "boolean": true},
+        {"offset": "0x67", "name": "unknown_067", "type": "Byte", "boolean": true}
+    ]
+}

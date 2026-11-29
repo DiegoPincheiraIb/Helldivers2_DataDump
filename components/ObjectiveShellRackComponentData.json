@@ -1,0 +1,15 @@
+{
+    "struct_name": "ObjectiveShellRackComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x0C",
+    "entity_names": "UIDComponentData",
+    "payload_trailer": "00000000",
+    "struct_fields": [
+        {"offset": "0x000", "name": "fire_delay", "type": "Float"},
+        {"offset": "0x004", "name": "shell_spawn_count", "type": "Integer"},
+        {"offset": "0x008", "name": "sync_initial_delay_to_last_minigame", "type": "Byte", "boolean": true},
+        {"offset": "0x009", "name": "unknown_009", "type": "Byte", "boolean": true},
+        {"offset": "0x00A", "name": "unknown_00A", "type": "Byte", "boolean": true},
+        {"offset": "0x00B", "name": "unknown_00B", "type": "Byte", "boolean": true}
+    ]
+}

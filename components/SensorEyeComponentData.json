@@ -1,0 +1,20 @@
+{
+    "struct_name": "SensorEyeComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x2C",
+    "entity_names": "UIDComponentData",
+    "known_matches": "compdata_matches",
+    "struct_fields": [
+        {"offset": "0x000", "name": "distance", "type": "Float"},
+        {"offset": "0x004", "name": "peripheral_distance", "type": "Float"},
+        {"offset": "0x008", "name": "back_distance", "type": "Float"},
+        {"offset": "0x00C", "name": "angle_horizontal", "type": "Float"},
+        {"offset": "0x010", "name": "angle_vertical", "type": "Float"},
+        {"offset": "0x014", "name": "sight_node", "type": "Integer"},
+        {"offset": "0x018", "name": "use_sight_node_for_direction", "type": "Byte", "boolean": true},
+        {"offset": "0x01C", "name": "vision_raycast_template", "type": "Integer", "enum": "RaycastTemplate"},
+        {"offset": "0x020", "name": "eye_type", "type": "Integer", "enum": "EyeType"},
+        {"offset": "0x024", "name": "ignore_inside_foliage_distance", "type": "Float"},
+        {"offset": "0x028", "name": "inside_foliage_distance", "type": "Float"}
+    ]
+}

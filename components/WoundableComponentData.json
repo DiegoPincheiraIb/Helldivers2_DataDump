@@ -1,0 +1,15 @@
+{
+    "struct_name": "WoundableComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x18",
+    "entity_names": "UIDComponentData",
+    "known_matches": "compdata_matches",
+    "struct_fields": [
+        {"offset": "0x000", "name": "wound_lut", "type": "Integer", "enum": "WoundLUT"},
+        {"offset": "0x004", "name": "unknown_004", "type": "Integer"},
+        {"offset": "0x008", "name": "min_radius", "type": "Float"},
+        {"offset": "0x00C", "name": "max_radius", "type": "Float"},
+        {"offset": "0x010", "name": "max_damage", "type": "Float"},
+        {"offset": "0x014", "name": "unknown_014", "type": "Integer"}
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "struct_name": "ObjectiveVehicleDeliveryComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x08",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "radius", "type": "Float"},
+        {"offset": "0x004", "name": "delivery_tag", "type": "Integer"}
+    ]
+}

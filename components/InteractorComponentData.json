@@ -1,0 +1,16 @@
+{
+    "struct_name": "InteractorComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x18",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "radius", "type": "Float"},
+        {"offset": "0x004", "name": "node", "type": "Integer"},
+        {"offset": "0x008", "name": "node_offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+            {"offset": "0x000", "name": "x", "type": "Float"},
+            {"offset": "0x004", "name": "y", "type": "Float"},
+            {"offset": "0x008", "name": "z", "type": "Float"}
+        ]},
+        {"offset": "0x014", "name": "camera_forward_offset", "type": "Float"}
+    ]
+}

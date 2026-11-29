@@ -1,0 +1,17 @@
+{
+    "struct_name": "WeaponWindUpComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x24",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x00", "name": "wind_up_time", "type": "Float"},
+        {"offset": "0x04", "name": "wind_down_time", "type": "Float"},
+        {"offset": "0x08", "name": "rpm_anim_id", "type": "Integer"},
+        {"offset": "0x0C", "name": "rpm_multiplier", "type": "Float"},
+        {"offset": "0x10", "name": "wind_up_sound", "type": "Integer"},
+        {"offset": "0x14", "name": "wind_down_sound", "type": "Integer"},
+        {"offset": "0x18", "name": "wind_up_anim", "type": "Integer"},
+        {"offset": "0x1C", "name": "wind_down_anim", "type": "Integer"},
+        {"offset": "0x20", "name": "unknown_20", "type": "Integer"}
+    ]
+}

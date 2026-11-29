@@ -1,0 +1,10 @@
+{
+    "struct_name": "ShipInventoryComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x08",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "my_ship_alarm_sound", "type": "Integer"},
+        {"offset": "0x004", "name": "other_ship_alarm_sound", "type": "Integer"}
+    ]
+}

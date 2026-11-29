@@ -1,0 +1,26 @@
+{
+    "struct_name": "AiSquadComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x70",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x00", "name": "replenish_members_on_exit_ghost", "type": "Byte", "boolean": true},
+        {"offset": "0x01", "name": "squad_type", "type": "Byte", "enum": "SquadType"},
+        {"offset": "0x02", "name": "unknown_002", "type": "Byte", "boolean": true},
+        {"offset": "0x03", "name": "unknown_003", "type": "Byte", "boolean": true},
+        {"offset": "0x04", "name": "cohesion_multiplier", "type": "Float"},
+        {"offset": "0x08", "name": "catch_up_start_distance", "type": "Float"},
+        {"offset": "0x0C", "name": "catch_up_stop_distance", "type": "Float"},
+        {
+            "offset": "0x10",
+            "name": "squad_members",
+            "type": "Array[6]",
+            "stride": "0x10",
+            "nested_fields": [
+                {"offset": "0x00", "name": "member_path", "type": "Qword"},
+                {"offset": "0x08", "name": "amount", "type": "Integer"},
+                {"offset": "0x0C", "name": "node", "type": "Integer"}
+            ]
+        }
+    ]
+}

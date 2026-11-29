@@ -1,0 +1,18 @@
+{
+    "struct_name": "AbilityComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x20",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {
+            "offset": "0x00",
+            "name": "spawn_abilities",
+            "type": "Array[4]",
+            "stride": "0x08",
+            "nested_fields": [
+                {"offset": "0x00", "name": "job", "type": "Integer", "enum": "AiJob"},
+                {"offset": "0x04", "name": "ability", "type": "Integer", "enum": "AbilityId"}
+            ]
+        }
+    ]
+}

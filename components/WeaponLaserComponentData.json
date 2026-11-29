@@ -1,0 +1,12 @@
+{
+    "struct_name": "WeaponLaserComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x18",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x00", "name": "laser_effect_path", "type": "Qword"},
+        {"offset": "0x08", "name": "dot_effect_path", "type": "Qword"},
+        {"offset": "0x10", "name": "max_length", "type": "Float"},
+        {"offset": "0x14", "name": "attach_node", "type": "Integer"}
+    ]
+}

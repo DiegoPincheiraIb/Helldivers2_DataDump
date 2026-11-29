@@ -1,0 +1,12 @@
+{
+    "struct_name": "ShipTeleporterComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x10",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x00", "name": "charge_time", "type": "Float"},
+        {"offset": "0x04", "name": "spawn_time", "type": "Float"},
+        {"offset": "0x08", "name": "cooldown_time", "type": "Float"},
+        {"offset": "0x0C", "name": "unknown_00C", "type": "Integer"}
+    ]
+}

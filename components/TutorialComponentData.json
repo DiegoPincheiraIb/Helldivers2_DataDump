@@ -1,0 +1,11 @@
+{
+    "struct_name": "TutorialComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x108",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "debug_dictionary", "type": "Integer[64]"},
+        {"offset": "0x100", "name": "multiple_death_count", "type": "Integer"},
+        {"offset": "0x104", "name": "unknown_104", "type": "Integer"}
+    ]
+}

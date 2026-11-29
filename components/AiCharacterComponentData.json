@@ -1,0 +1,38 @@
+{
+    "struct_name": "AiCharacterComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x50",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "preferred_speed", "type": "Float"},
+        {"offset": "0x004", "name": "maximum_speed", "type": "Float"},
+        {"offset": "0x008", "name": "fire_avoidance", "type": "Float"},
+        {"offset": "0x00C", "name": "boids_cohesion_strength", "type": "Float"},
+        {"offset": "0x010", "name": "boids_optimal_distance", "type": "Float"},
+        {"offset": "0x014", "name": "boids_view_radius", "type": "Float"},
+        {"offset": "0x018", "name": "unknown_018", "type": "Byte", "boolean": true},
+        {"offset": "0x019", "name": "unknown_019", "type": "Byte", "boolean": true},
+        {"offset": "0x01A", "name": "unknown_01A", "type": "Byte", "boolean": true},
+        {"offset": "0x01B", "name": "unknown_01B", "type": "Byte", "boolean": true},
+        {"offset": "0x01C", "name": "steering_properties", "type": "Struct", "struct_size": "0x20", "nested_fields": [
+            {"offset": "0x000", "name": "collision_penalty", "type": "Float"},
+            {"offset": "0x004", "name": "penetration_penalty", "type": "Float"},
+            {"offset": "0x008", "name": "wall_following_angle", "type": "Float"},
+            {"offset": "0x00C", "name": "dodging_penalty", "type": "Float"},
+            {"offset": "0x010", "name": "velocity_hysteresis", "type": "Float"},
+            {"offset": "0x014", "name": "sidedness_changing_penalty", "type": "Float"},
+            {"offset": "0x018", "name": "weight", "type": "Float"},
+            {"offset": "0x01C", "name": "priority", "type": "Integer"}
+        ]},
+        {"offset": "0x03C", "name": "sensor_aabb", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+            {"offset": "0x000", "name": "bottom_extent", "type": "Float"},
+            {"offset": "0x004", "name": "top_extent", "type": "Float"},
+            {"offset": "0x008", "name": "half_width", "type": "Float"}
+        ]},
+        {"offset": "0x048", "name": "default_mode", "type": "Integer", "enum": "AiCharacterMode"},
+        {"offset": "0x04C", "name": "modulate_movespeed_on_turns", "type": "Byte", "boolean": true},
+        {"offset": "0x04D", "name": "unknown_04D", "type": "Byte", "boolean": true},
+        {"offset": "0x04E", "name": "unknown_04E", "type": "Byte", "boolean": true},
+        {"offset": "0x04F", "name": "unknown_04F", "type": "Byte", "boolean": true}
+    ]
+}

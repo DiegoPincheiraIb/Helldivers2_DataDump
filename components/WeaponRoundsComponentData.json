@@ -1,0 +1,83 @@
+{
+    "struct_name": "WeaponRoundsComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x88",
+    "entity_names": "UIDComponentData",
+    "known_matches": "compdata_matches",
+    "struct_fields": [
+        {
+            "offset": "0x000", "name": "ammo_infos", "type": "Struct", "struct_size": "0x40",
+            "nested_fields": [
+                {
+                    "offset": "0x00", "name": "primary_recoil_modifiers", "type": "Struct", "struct_size": "0x18",
+                    "nested_fields": [
+                        {"offset": "0x00", "name": "horizontal_multiplier", "type": "Float"},
+                        {"offset": "0x04", "name": "vertical_multiplier", "type": "Float"},
+                        {"offset": "0x08", "name": "drift_horizontal_multiplier", "type": "Float"},
+                        {"offset": "0x0C", "name": "drift_vertical_multiplier", "type": "Float"},
+                        {"offset": "0x10", "name": "climb_horizontal_multiplier", "type": "Float"},
+                        {"offset": "0x14", "name": "climb_vertical_multiplier", "type": "Float"}
+                    ]
+                },
+                {
+                    "offset": "0x18", "name": "primary_spread_modifiers", "type": "Struct", "struct_size": "0x08",
+                    "nested_fields": [
+                        {"offset": "0x00", "name": "horizontal", "type": "Float"},
+                        {"offset": "0x04", "name": "vertical", "type": "Float"}
+                    ]
+                },
+                {
+                    "offset": "0x20", "name": "secondary_recoil_modifiers", "type": "Struct", "struct_size": "0x18",
+                    "nested_fields": [
+                        {"offset": "0x00", "name": "horizontal_multiplier", "type": "Float"},
+                        {"offset": "0x04", "name": "vertical_multiplier", "type": "Float"},
+                        {"offset": "0x08", "name": "drift_horizontal_multiplier", "type": "Float"},
+                        {"offset": "0x0C", "name": "drift_vertical_multiplier", "type": "Float"},
+                        {"offset": "0x10", "name": "climb_horizontal_multiplier", "type": "Float"},
+                        {"offset": "0x14", "name": "climb_vertical_multiplier", "type": "Float"}
+                    ]
+                },
+                {
+                    "offset": "0x38", "name": "secondary_spread_modifiers", "type": "Struct", "struct_size": "0x08",
+                    "nested_fields": [
+                        {"offset": "0x00", "name": "horizontal", "type": "Float"},
+                        {"offset": "0x04", "name": "vertical", "type": "Float"}
+                    ]
+                }
+            ]
+        },
+        {
+            "offset": "0x040", "name": "ammo_types", "type": "Struct", "struct_size": "0x08",
+            "nested_fields": [
+                {"offset": "0x00", "name": "primary_projectile_type", "type": "ProjectileType"},
+                {"offset": "0x04", "name": "alternate_projectile_type", "type": "ProjectileType"}
+            ]
+        },
+        {
+            "offset": "0x048", "name": "magazine_capacity", "type": "Struct", "struct_size": "0x08",
+            "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"}
+            ]
+        },
+        {"offset": "0x050", "name": "ammo_capacity", "type": "Integer"},
+        {"offset": "0x054", "name": "ammo_refill", "type": "Integer"},
+        {"offset": "0x058", "name": "ammo", "type": "Integer"},
+        {"offset": "0x05C", "name": "reload_amount", "type": "Integer"},
+        {
+            "offset": "0x060", "name": "reload_thresholds", "type": "Struct", "struct_size": "0x08",
+            "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"}
+            ]
+        },
+        {"offset": "0x068", "name": "chambered", "type": "Integer"},
+        {"offset": "0x06C", "name": "magazine_switch_audio", "type": "Integer"},
+        {"offset": "0x070", "name": "magazine_0_weapon_anim", "type": "Integer"},
+        {"offset": "0x074", "name": "magazine_0_wielder_anim", "type": "Integer"},
+        {"offset": "0x078", "name": "magazine_1_weapon_anim", "type": "Integer"},
+        {"offset": "0x07C", "name": "magazine_1_wielder_anim", "type": "Integer"},
+        {"offset": "0x080", "name": "magazine_anim_variable", "type": "Integer"},
+        {"offset": "0x084", "name": "unknown_084", "type": "Integer"}
+    ]
+}

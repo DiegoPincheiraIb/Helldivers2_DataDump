@@ -1,0 +1,18 @@
+{
+    "struct_name": "SpawnLinkComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x1C",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "is_spawner", "type": "Byte", "boolean": true},
+        {"offset": "0x001", "name": "unknown_001", "type": "Byte", "boolean": true},
+        {"offset": "0x002", "name": "unknown_002", "type": "Byte", "boolean": true},
+        {"offset": "0x003", "name": "unknown_003", "type": "Byte", "boolean": true},
+        {"offset": "0x004", "name": "max_product_count", "type": "Integer"},
+        {"offset": "0x008", "name": "product_notify_on_spawned", "type": "Integer"},
+        {"offset": "0x00C", "name": "product_notify_on_dead", "type": "Integer"},
+        {"offset": "0x010", "name": "product_notify_on_removed", "type": "Integer"},
+        {"offset": "0x014", "name": "spawner_notify_on_dead", "type": "Integer"},
+        {"offset": "0x018", "name": "spawner_notify_on_removed", "type": "Integer"}
+    ]
+}

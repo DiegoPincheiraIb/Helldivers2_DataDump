@@ -1,0 +1,17 @@
+{
+    "struct_name": "MusicIntensifierComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x18",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "unaware_value", "type": "Float"},
+        {"offset": "0x004", "name": "attacking_value", "type": "Float"},
+        {"offset": "0x008", "name": "engaged_value", "type": "Float"},
+        {"offset": "0x00C", "name": "unaware_distance", "type": "Float"},
+        {"offset": "0x010", "name": "attacking_distance", "type": "Float"},
+        {"offset": "0x014", "name": "is_major_unit", "type": "Byte", "boolean": true},
+        {"offset": "0x015", "name": "unknown_015", "type": "Byte", "boolean": true},
+        {"offset": "0x016", "name": "unknown_016", "type": "Byte", "boolean": true},
+        {"offset": "0x017", "name": "unknown_017", "type": "Byte", "boolean": true}
+    ]
+}

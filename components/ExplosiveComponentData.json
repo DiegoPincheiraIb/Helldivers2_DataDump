@@ -1,0 +1,148 @@
+{
+    "struct_name": "ExplosiveComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x168",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "mode", "type": "Integer", "enum": "ExplosiveMode"},
+        {"offset": "0x004", "name": "collision_raycast_filter", "type": "Integer", "enum": "RaycastTemplate"},
+        {"offset": "0x008", "name": "arming_delay", "type": "Float"},
+        {"offset": "0x00C", "name": "explosion_delay", "type": "Float"},
+        {"offset": "0x010", "name": "removal_delay", "type": "Float"},
+        {"offset": "0x014", "name": "start_active", "type": "Byte", "boolean": true},
+        {"offset": "0x015", "name": "hide_on_explosion", "type": "Byte", "boolean": true},
+        {"offset": "0x016", "name": "destroy_actor_on_explosion", "type": "Byte", "boolean": true},
+        {"offset": "0x017", "name": "ignore_friendly_fire", "type": "Byte", "boolean": true},
+        {"offset": "0x018", "name": "unknown_018", "type": "Integer"},
+        {"offset": "0x01C", "name": "impact_distance", "type": "Float"},
+        {"offset": "0x020", "name": "impact_airburst_distance", "type": "Float"},
+        {"offset": "0x024", "name": "explosion_type", "type": "ExplosionType"},
+        {"offset": "0x028", "name": "impact_explosion_type", "type": "ExplosionType"},
+        {"offset": "0x02C", "name": "on_exploded_sound", "type": "Integer"},
+        {"offset": "0x030", "name": "on_status_effect_done_sound", "type": "Integer"},
+        {"offset": "0x034", "name": "unknown_034", "type": "Integer"},
+        {"offset": "0x038", "name": "armed_effect", "type": "Struct", "struct_size": "0x30", "nested_fields": [
+            {"offset": "0x00", "name": "particle_effect", "type": "Qword"},
+            {"offset": "0x08", "name": "offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x14", "name": "rotation_offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x20", "name": "node_id", "type": "Integer"},
+            {"offset": "0x24", "name": "trigger_emit_event", "type": "Integer"},
+            {"offset": "0x28", "name": "link_option", "type": "Integer", "enum": "UnitEffectOrphanStrategy"},
+            {"offset": "0x2C", "name": "flags", "type": "BitfieldGroup", "bit_count": 5, "flatten": true, "fields": [
+                {"bit": 1, "name": "inherit_rotation"},
+                {"bit": 2, "name": "linked"},
+                {"bit": 3, "name": "spawn_on_camera"},
+                {"bit": 4, "name": "unknown_subbyte4"},
+                {"bit": 5, "name": "unknown_subbyte5"}
+            ]}
+        ]},
+        {"offset": "0x068", "name": "trail_effect", "type": "Struct", "struct_size": "0x30", "nested_fields": [
+            {"offset": "0x00", "name": "particle_effect", "type": "Qword"},
+            {"offset": "0x08", "name": "offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x14", "name": "rotation_offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x20", "name": "node_id", "type": "Integer"},
+            {"offset": "0x24", "name": "trigger_emit_event", "type": "Integer"},
+            {"offset": "0x28", "name": "link_option", "type": "Integer", "enum": "UnitEffectOrphanStrategy"},
+            {"offset": "0x2C", "name": "flags", "type": "BitfieldGroup", "bit_count": 5, "flatten": true, "fields": [
+                {"bit": 1, "name": "inherit_rotation"},
+                {"bit": 2, "name": "linked"},
+                {"bit": 3, "name": "spawn_on_camera"},
+                {"bit": 4, "name": "unknown_subbyte4"},
+                {"bit": 5, "name": "unknown_subbyte5"}
+            ]}
+        ]},
+        {"offset": "0x098", "name": "status_effect_particle_effect", "type": "Struct", "struct_size": "0x30", "nested_fields": [
+            {"offset": "0x00", "name": "particle_effect", "type": "Qword"},
+            {"offset": "0x08", "name": "offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x14", "name": "rotation_offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x20", "name": "node_id", "type": "Integer"},
+            {"offset": "0x24", "name": "trigger_emit_event", "type": "Integer"},
+            {"offset": "0x28", "name": "link_option", "type": "Integer", "enum": "UnitEffectOrphanStrategy"},
+            {"offset": "0x2C", "name": "flags", "type": "BitfieldGroup", "bit_count": 5, "flatten": true, "fields": [
+                {"bit": 1, "name": "inherit_rotation"},
+                {"bit": 2, "name": "linked"},
+                {"bit": 3, "name": "spawn_on_camera"},
+                {"bit": 4, "name": "unknown_subbyte4"},
+                {"bit": 5, "name": "unknown_subbyte5"}
+            ]}
+        ]},
+        {"offset": "0x0C8", "name": "status_effect_done_particle_effect", "type": "Struct", "struct_size": "0x30", "nested_fields": [
+            {"offset": "0x00", "name": "particle_effect", "type": "Qword"},
+            {"offset": "0x08", "name": "offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x14", "name": "rotation_offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x20", "name": "node_id", "type": "Integer"},
+            {"offset": "0x24", "name": "trigger_emit_event", "type": "Integer"},
+            {"offset": "0x28", "name": "link_option", "type": "Integer", "enum": "UnitEffectOrphanStrategy"},
+            {"offset": "0x2C", "name": "flags", "type": "BitfieldGroup", "bit_count": 5, "flatten": true, "fields": [
+                {"bit": 1, "name": "inherit_rotation"},
+                {"bit": 2, "name": "linked"},
+                {"bit": 3, "name": "spawn_on_camera"},
+                {"bit": 4, "name": "unknown_subbyte4"},
+                {"bit": 5, "name": "unknown_subbyte5"}
+            ]}
+        ]},
+        {"offset": "0x0F8", "name": "armed_sound", "type": "Integer"},
+        {"offset": "0x0FC", "name": "status_effect_template", "type": "Struct", "struct_size": "0x38", "nested_fields": [
+            {"offset": "0x00", "name": "effect_template", "type": "Struct", "struct_size": "0x28", "nested_fields": [
+                {"offset": "0x00", "name": "template_type", "type": "StatusEffectTemplateType"},
+                {"offset": "0x04", "name": "effects", "type": "Array[4]", "stride": "0x08", "nested_fields": [
+                    {"offset": "0x00", "name": "type", "type": "StatusEffectType"},
+                    {"offset": "0x04", "name": "value_per_second", "type": "Float"}
+                ]},
+                {"offset": "0x24", "name": "needs_to_hit_valid_actor", "type": "Integer"}
+            ]},
+            {"offset": "0x28", "name": "lifetime", "type": "Float"},
+            {"offset": "0x2C", "name": "trigger_volume_node_name", "type": "Integer"},
+            {"offset": "0x30", "name": "inner_radius", "type": "Float"},
+            {"offset": "0x34", "name": "outer_radius", "type": "Float"}
+        ]},
+        {"offset": "0x134", "name": "trigger_actor", "type": "Integer"},
+        {"offset": "0x138", "name": "collision_actor", "type": "Integer"},
+        {"offset": "0x13C", "name": "explode_on_death", "type": "Byte", "boolean": true},
+        {"offset": "0x13D", "name": "unknown_013D", "type": "Byte", "boolean": true},
+        {"offset": "0x13E", "name": "unknown_013E", "type": "Byte", "boolean": true},
+        {"offset": "0x13F", "name": "unknown_013F", "type": "Byte", "boolean": true},
+        {"offset": "0x140", "name": "unknown_0140", "type": "Integer"},
+        {"offset": "0x144", "name": "unknown_0144", "type": "Float"},
+        {"offset": "0x148", "name": "on_armed_ability", "type": "Integer", "enum": "AbilityId"},
+        {"offset": "0x14C", "name": "unknown_014C", "type": "Float"},
+        {"offset": "0x150", "name": "unknown_0150", "type": "Float"},
+        {"offset": "0x154", "name": "unknown_0154", "type": "Float"},
+        {"offset": "0x158", "name": "unknown_0158", "type": "Integer"},
+        {"offset": "0x15C", "name": "unknown_015C", "type": "Integer"},
+        {"offset": "0x160", "name": "unknown_0160", "type": "Integer", "enum": "AbilityId"},
+        {"offset": "0x164", "name": "unknown_0164", "type": "Integer"}
+    ]
+}

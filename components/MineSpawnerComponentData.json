@@ -1,0 +1,18 @@
+{
+    "struct_name": "MineSpawnerComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x20",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "mine_path", "type": "Qword"},
+        {"offset": "0x008", "name": "area_width", "type": "Float"},
+        {"offset": "0x00C", "name": "area_depth", "type": "Float"},
+        {"offset": "0x010", "name": "mine_count_width", "type": "Integer"},
+        {"offset": "0x014", "name": "mine_count_depth", "type": "Integer"},
+        {"offset": "0x018", "name": "position_variance", "type": "Float"},
+        {"offset": "0x01C", "name": "marker_mines", "type": "Byte", "boolean": true},
+        {"offset": "0x01D", "name": "unknown_01D", "type": "Byte", "boolean": true},
+        {"offset": "0x01E", "name": "unknown_01E", "type": "Byte", "boolean": true},
+        {"offset": "0x01F", "name": "unknown_01F", "type": "Byte", "boolean": true}
+    ]
+}

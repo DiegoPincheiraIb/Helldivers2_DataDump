@@ -1,0 +1,17 @@
+{
+    "struct_name": "DetectorComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x18",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "detect_time_min", "type": "Float"},
+        {"offset": "0x004", "name": "detect_time_max", "type": "Float"},
+        {"offset": "0x008", "name": "noise_removal_time", "type": "Float"},
+        {"offset": "0x00C", "name": "vision_intensity_rate", "type": "Float"},
+        {"offset": "0x010", "name": "vision_intensity_decay", "type": "Float"},
+        {"offset": "0x014", "name": "avatar_always_enemy", "type": "Byte", "boolean": true},
+        {"offset": "0x015", "name": "unknown_015", "type": "Byte", "boolean": true},
+        {"offset": "0x016", "name": "unknown_016", "type": "Byte", "boolean": true},
+        {"offset": "0x017", "name": "unknown_017", "type": "Byte", "boolean": true}
+    ]
+}

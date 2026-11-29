@@ -1,0 +1,94 @@
+{
+    "struct_name": "StratagemBallComponentData",
+    "format": "keyed_table",
+    "struct_size": "0xD8",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x00", "name": "armed_audio_event", "type": "Integer"},
+        {"offset": "0x04", "name": "deployed_audio_event", "type": "Integer"},
+        {"offset": "0x08", "name": "deploy_animation_clip", "type": "Qword"},
+        {"offset": "0x10", "name": "stratagem_red_audio_start", "type": "Integer"},
+        {"offset": "0x14", "name": "stratagem_red_audio_stop", "type": "Integer"},
+        {"offset": "0x18", "name": "stratagem_blue_audio_start", "type": "Integer"},
+        {"offset": "0x1C", "name": "stratagem_blue_audio_stop", "type": "Integer"},
+        {"offset": "0x20", "name": "stratagem_illumination_flare_start", "type": "Integer"},
+        {"offset": "0x24", "name": "stratagem_illumination_flare_stop", "type": "Integer"},
+        {"offset": "0x28", "name": "stratagem_dialing_audio_start", "type": "Integer"},
+        {"offset": "0x2C", "name": "stratagem_dialing_audio_stop", "type": "Integer"},
+        {"offset": "0x30", "name": "stratagem_orbital_laser_incoming", "type": "Integer"},
+        {"offset": "0x34", "name": "unknown_034", "type": "Integer"},
+        {"offset": "0x38", "name": "stratagem_red_effect", "type": "Struct", "struct_size": "0x30", "nested_fields": [
+            {"offset": "0x00", "name": "particle_effect", "type": "Qword"},
+            {"offset": "0x08", "name": "offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x14", "name": "rotation_offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x20", "name": "node_id", "type": "Integer"},
+            {"offset": "0x24", "name": "trigger_emit_event", "type": "Integer"},
+            {"offset": "0x28", "name": "link_option", "type": "Integer", "enum": "UnitEffectOrphanStrategy"},
+            {"offset": "0x2C", "name": "flags", "type": "BitfieldGroup", "bit_count": 5, "flatten": true, "fields": [
+                {"bit": 1, "name": "inherit_rotation"},
+                {"bit": 2, "name": "linked"},
+                {"bit": 3, "name": "spawn_on_camera"},
+                {"bit": 4, "name": "unknown_subbyte4"},
+                {"bit": 5, "name": "unknown_subbyte5"}
+            ]}
+        ]},
+        {"offset": "0x68", "name": "stratagem_blue_effect", "type": "Struct", "struct_size": "0x30", "nested_fields": [
+            {"offset": "0x00", "name": "particle_effect", "type": "Qword"},
+            {"offset": "0x08", "name": "offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x14", "name": "rotation_offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x20", "name": "node_id", "type": "Integer"},
+            {"offset": "0x24", "name": "trigger_emit_event", "type": "Integer"},
+            {"offset": "0x28", "name": "link_option", "type": "Integer", "enum": "UnitEffectOrphanStrategy"},
+            {"offset": "0x2C", "name": "flags", "type": "BitfieldGroup", "bit_count": 5, "flatten": true, "fields": [
+                {"bit": 1, "name": "inherit_rotation"},
+                {"bit": 2, "name": "linked"},
+                {"bit": 3, "name": "spawn_on_camera"},
+                {"bit": 4, "name": "unknown_subbyte4"},
+                {"bit": 5, "name": "unknown_subbyte5"}
+            ]}
+        ]},
+        {"offset": "0x98", "name": "stratagem_yellow_effect", "type": "Struct", "struct_size": "0x30", "nested_fields": [
+            {"offset": "0x00", "name": "particle_effect", "type": "Qword"},
+            {"offset": "0x08", "name": "offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x14", "name": "rotation_offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x20", "name": "node_id", "type": "Integer"},
+            {"offset": "0x24", "name": "trigger_emit_event", "type": "Integer"},
+            {"offset": "0x28", "name": "link_option", "type": "Integer", "enum": "UnitEffectOrphanStrategy"},
+            {"offset": "0x2C", "name": "flags", "type": "BitfieldGroup", "bit_count": 5, "flatten": true, "fields": [
+                {"bit": 1, "name": "inherit_rotation"},
+                {"bit": 2, "name": "linked"},
+                {"bit": 3, "name": "spawn_on_camera"},
+                {"bit": 4, "name": "unknown_subbyte4"},
+                {"bit": 5, "name": "unknown_subbyte5"}
+            ]}
+        ]},
+        {"offset": "0xC8", "name": "idle_jump_strength", "type": "Float"},
+        {"offset": "0xCC", "name": "bias_jump_strength", "type": "Float"},
+        {"offset": "0xD0", "name": "strat_audio_cooldown_time", "type": "Float"},
+        {"offset": "0xD4", "name": "strat_audio_cooldown_distance", "type": "Float"}
+    ]
+}

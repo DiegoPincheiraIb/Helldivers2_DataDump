@@ -1,0 +1,61 @@
+{
+    "struct_name": "VehicleMotionComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x1C8",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "acceleration", "type": "Float"},
+        {"offset": "0x004", "name": "friction", "type": "Float"},
+        {"offset": "0x008", "name": "actor_name", "type": "Integer"},
+        {"offset": "0x00C", "name": "speed_limit", "type": "Float"},
+        {"offset": "0x010", "name": "unknown_010", "type": "Integer[32]"},
+        {"offset": "0x090", "name": "unknown_090", "type": "Float"},
+        {"offset": "0x094", "name": "unknown_094", "type": "Integer[36]"},
+        {"offset": "0x124", "name": "flip_steering", "type": "Byte", "boolean": true},
+        {"offset": "0x125", "name": "unknown_125", "type": "Byte", "boolean": true},
+        {"offset": "0x126", "name": "unknown_126", "type": "Byte", "boolean": true},
+        {"offset": "0x127", "name": "unknown_127", "type": "Byte", "boolean": true},
+        {"offset": "0x128", "name": "base_impact_damage_deceleration", "type": "Float"},
+        {"offset": "0x12C", "name": "max_impact_damage_deceleration", "type": "Float"},
+        {"offset": "0x130", "name": "base_received_impact_damage", "type": "Float"},
+        {"offset": "0x134", "name": "max_received_impact_damage", "type": "Float"},
+        {"offset": "0x138", "name": "impact_damage_invulnerability_time", "type": "Float"},
+        {"offset": "0x13C", "name": "impact_type", "type": "SurfaceImpactType"},
+        {"offset": "0x140", "name": "base_received_dirt", "type": "Float"},
+        {"offset": "0x144", "name": "max_received_dirt", "type": "Float"},
+        {"offset": "0x148", "name": "brake_resistance", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+            {"offset": "0x00", "name": "resistance_end", "type": "Integer"},
+            {"offset": "0x04", "name": "resistance_strength", "type": "Integer"}
+        ]},
+        {"offset": "0x150", "name": "accelerator_resistance", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+            {"offset": "0x00", "name": "resistance_end", "type": "Integer"},
+            {"offset": "0x04", "name": "resistance_strength", "type": "Integer"}
+        ]},
+        {"offset": "0x158", "name": "engine_damage_rpm_multiplier", "type": "Float"},
+        {"offset": "0x15C", "name": "engine_damage_torque_multiplier", "type": "Float"},
+        {"offset": "0x160", "name": "transmission_damage_gear_change_time_multiplier", "type": "Float"},
+        {"offset": "0x164", "name": "wheel_bare_rim_radius", "type": "Float"},
+        {"offset": "0x168", "name": "wheel_damage_friction_multiplier", "type": "Float"},
+        {"offset": "0x16C", "name": "steering_responsiveness", "type": "Float"},
+        {"offset": "0x170", "name": "throttle_responsiveness", "type": "Float"},
+        {"offset": "0x174", "name": "unknown_174", "type": "Float"},
+        {"offset": "0x178", "name": "brake_responsiveness", "type": "Float"},
+        {"offset": "0x17C", "name": "unknown_17C", "type": "Float"},
+        {"offset": "0x180", "name": "offroad_mode", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+            {"offset": "0x00", "name": "has_offroad_mode", "type": "Byte", "boolean": true},
+            {"offset": "0x01", "name": "unknown_001", "type": "Byte", "boolean": true},
+            {"offset": "0x02", "name": "unknown_002", "type": "Byte", "boolean": true},
+            {"offset": "0x03", "name": "unknown_003", "type": "Byte", "boolean": true},
+            {"offset": "0x04", "name": "gear_ratio", "type": "Float"},
+            {"offset": "0x08", "name": "delay", "type": "Float"}
+        ]},
+        {"offset": "0x18C", "name": "blocker_actors", "type": "Integer[8]"},
+        {"offset": "0x1AC", "name": "remote_simulation_use_physics", "type": "Byte", "boolean": true},
+        {"offset": "0x1AD", "name": "remote_simulation_use_velocity", "type": "Byte", "boolean": true},
+        {"offset": "0x1AE", "name": "remote_simulation_enabled", "type": "Byte", "boolean": true},
+        {"offset": "0x1AF", "name": "unknown_1AF", "type": "Byte", "boolean": true},
+        {"offset": "0x1B0", "name": "unknown_1B0", "type": "Integer"},
+        {"offset": "0x1B4", "name": "unknown_1B4", "type": "Integer[4]"},
+        {"offset": "0x1C4", "name": "unknown_1C4", "type": "Integer"}
+    ]
+}

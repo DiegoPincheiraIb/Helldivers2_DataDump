@@ -1,0 +1,20 @@
+{
+    "struct_name": "MinigameStratagemArcadeComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x30",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x00", "name": "start_game", "type": "Integer"},
+        {"offset": "0x04", "name": "button_press", "type": "Integer"},
+        {"offset": "0x08", "name": "input_completed", "type": "Integer"},
+        {"offset": "0x0C", "name": "input_correct", "type": "Integer"},
+        {"offset": "0x10", "name": "input_incorrect", "type": "Integer"},
+        {"offset": "0x14", "name": "music_start", "type": "Integer"},
+        {"offset": "0x18", "name": "round_completed", "type": "Integer"},
+        {"offset": "0x1C", "name": "round_failed", "type": "Integer"},
+        {"offset": "0x20", "name": "round_reset", "type": "Integer"},
+        {"offset": "0x24", "name": "round_result", "type": "Integer"},
+        {"offset": "0x28", "name": "round_start", "type": "Integer"},
+        {"offset": "0x2C", "name": "unknown_02C", "type": "Integer"}
+    ]
+}

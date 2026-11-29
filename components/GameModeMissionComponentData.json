@@ -1,0 +1,15 @@
+{
+    "struct_name": "GameModeMissionComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x06",
+    "entity_names": "UIDComponentData",
+    "payload_trailer": "0000",
+    "struct_fields": [
+        {"offset": "0x00", "name": "is_opportunity_mission", "type": "Byte", "boolean": true},
+        {"offset": "0x01", "name": "is_tutorial_mission", "type": "Byte", "boolean": true},
+        {"offset": "0x02", "name": "is_blitz_mission", "type": "Byte", "boolean": true},
+        {"offset": "0x03", "name": "is_horde_mission", "type": "Byte", "boolean": true},
+        {"offset": "0x04", "name": "is_gloom_mission", "type": "Byte", "boolean": true},
+        {"offset": "0x05", "name": "unknown_005", "type": "Byte", "boolean": true}
+    ]
+}

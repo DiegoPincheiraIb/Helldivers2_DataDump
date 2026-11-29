@@ -1,0 +1,11 @@
+{
+    "struct_name": "LocalUnitComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x10",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "unit_path", "type": "Qword"},
+        {"offset": "0x008", "name": "scale", "type": "Float"},
+        {"offset": "0x00C", "name": "unknown_00C", "type": "Integer"}
+    ]
+}

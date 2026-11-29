@@ -1,0 +1,28 @@
+{
+    "struct_name": "VoIntensityComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x80",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {
+            "offset": "0x00",
+            "name": "levels",
+            "type": "Array[3]",
+            "stride": "0x28",
+            "nested_fields": [
+                {"offset": "0x00", "name": "intensity_value", "type": "Integer"},
+                {"offset": "0x04", "name": "min_duration", "type": "Float"},
+                {"offset": "0x08", "name": "combat_intensity", "type": "Float"},
+                {"offset": "0x0C", "name": "enemy_proximity", "type": "Float"},
+                {"offset": "0x10", "name": "alert_level", "type": "Integer"},
+                {"offset": "0x14", "name": "since_last_shot", "type": "Float"},
+                {"offset": "0x18", "name": "injury_type", "type": "InjuryEffectType"},
+                {"offset": "0x1C", "name": "damage_over_time", "type": "Integer"},
+                {"offset": "0x20", "name": "health_percentage", "type": "Float"},
+                {"offset": "0x24", "name": "unknown_024", "type": "Float"}
+            ]
+        },
+        {"offset": "0x78", "name": "damage_over_time_span", "type": "Integer"},
+        {"offset": "0x7C", "name": "unknown_07C", "type": "Integer"}
+    ]
+}

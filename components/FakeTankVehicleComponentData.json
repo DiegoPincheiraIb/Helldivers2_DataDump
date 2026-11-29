@@ -1,0 +1,12 @@
+{
+    "struct_name": "FakeTankVehicleComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x0C",
+    "entity_names": "UIDComponentData",
+    "payload_trailer": "00000000",
+    "struct_fields": [
+        {"offset": "0x000", "name": "audio_engine_source", "type": "Integer"},
+        {"offset": "0x004", "name": "audio_engine_started", "type": "Integer"},
+        {"offset": "0x008", "name": "audio_engine_stopped", "type": "Integer"}
+    ]
+}

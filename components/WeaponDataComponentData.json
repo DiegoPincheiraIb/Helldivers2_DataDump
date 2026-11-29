@@ -1,0 +1,198 @@
+{
+    "struct_name": "WeaponDataComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x4D0",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "recoil_info", "type": "Struct", "struct_size": "0x3C", "nested_fields": [
+            {"offset": "0x00", "name": "drift", "type": "Struct", "struct_size": "0x1C", "nested_fields": [
+                {"offset": "0x00", "name": "horizontal_recoil", "type": "Float"},
+                {"offset": "0x04", "name": "vertical_recoil", "type": "Float"},
+                {"offset": "0x08", "name": "unknown_008", "type": "Float"},
+                {"offset": "0x0C", "name": "unknown_00C", "type": "Float"},
+                {"offset": "0x10", "name": "horizontal_bias", "type": "Float"},
+                {"offset": "0x14", "name": "random_amount", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                    {"offset": "0x00", "name": "x", "type": "Float"},
+                    {"offset": "0x04", "name": "y", "type": "Float"}
+                ]}
+            ]},
+            {"offset": "0x1C", "name": "climb", "type": "Struct", "struct_size": "0x1C", "nested_fields": [
+                {"offset": "0x00", "name": "horizontal_recoil", "type": "Float"},
+                {"offset": "0x04", "name": "vertical_recoil", "type": "Float"},
+                {"offset": "0x08", "name": "unknown_008", "type": "Float"},
+                {"offset": "0x0C", "name": "unknown_00C", "type": "Float"},
+                {"offset": "0x10", "name": "horizontal_bias", "type": "Float"},
+                {"offset": "0x14", "name": "random_amount", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+                    {"offset": "0x00", "name": "x", "type": "Float"},
+                    {"offset": "0x04", "name": "y", "type": "Float"}
+                ]}
+            ]},
+            {"offset": "0x38", "name": "wielder_animation_recoil_amount_increment_per_shot", "type": "Float"}
+        ]},
+        {"offset": "0x03C", "name": "recoil_modifiers", "type": "Struct", "struct_size": "0x18", "nested_fields": [
+            {"offset": "0x00", "name": "horizontal_multiplier", "type": "Float"},
+            {"offset": "0x04", "name": "vertical_multiplier", "type": "Float"},
+            {"offset": "0x08", "name": "drift_horizontal_multiplier", "type": "Float"},
+            {"offset": "0x0C", "name": "drift_vertical_multiplier", "type": "Float"},
+            {"offset": "0x10", "name": "climb_horizontal_multiplier", "type": "Float"},
+            {"offset": "0x14", "name": "climb_vertical_multiplier", "type": "Float"}
+        ]},
+        {"offset": "0x054", "name": "spread_info", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+            {"offset": "0x00", "name": "horizontal", "type": "Float"},
+            {"offset": "0x04", "name": "vertical", "type": "Float"}
+        ]},
+        {"offset": "0x05C", "name": "unknown_05C", "type": "Integer"},
+        {"offset": "0x060", "name": "spread_modifiers", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+            {"offset": "0x00", "name": "horizontal", "type": "Float"},
+            {"offset": "0x04", "name": "vertical", "type": "Float"}
+        ]},
+        {"offset": "0x068", "name": "sway_multiplier", "type": "Float"},
+        {"offset": "0x06C", "name": "aim_block_length", "type": "Float"},
+        {"offset": "0x070", "name": "is_suppressed", "type": "Byte", "boolean": true},
+        {"offset": "0x074", "name": "aim_zoom", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+            {"offset": "0x00", "name": "x", "type": "Float"},
+            {"offset": "0x04", "name": "y", "type": "Float"},
+            {"offset": "0x08", "name": "z", "type": "Float"}
+        ]},
+        {"offset": "0x080", "name": "scope_sway", "type": "Float"},
+        {"offset": "0x084", "name": "noise_template", "type": "Integer", "enum": "NoiseTemplate"},
+        {"offset": "0x088", "name": "visibility_modifier", "type": "Float"},
+        {"offset": "0x08C", "name": "num_burst_rounds", "type": "Integer"},
+        {"offset": "0x090", "name": "primary_fire_mode", "type": "Integer", "enum": "FireMode"},
+        {"offset": "0x094", "name": "secondary_fire_mode", "type": "Integer", "enum": "FireMode"},
+        {"offset": "0x098", "name": "tertiary_fire_mode", "type": "Integer", "enum": "FireMode"},
+        {"offset": "0x09C", "name": "unknown_09C", "type": "Integer"},
+        {"offset": "0x0A0", "name": "unknown_0A0", "type": "Qword"},
+        {"offset": "0x0A8", "name": "unknown_0A8", "type": "Qword"},
+        {"offset": "0x0B0", "name": "unknown_0B0", "type": "Qword"},
+        {"offset": "0x0B8", "name": "function_info", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+            {"offset": "0x00", "name": "left", "type": "WeaponFunctionType"},
+            {"offset": "0x04", "name": "right", "type": "WeaponFunctionType"}
+        ]},
+        {"offset": "0x0C0", "name": "unknown_0C0", "type": "Qword"},
+        {"offset": "0x0C8", "name": "always_show_crosshair", "type": "Integer"},
+        {"offset": "0x0CC", "name": "fire_nodes", "type": "Integer[24]"},
+        {"offset": "0x12C", "name": "aim_source_node", "type": "Integer"},
+        {"offset": "0x130", "name": "simultaneous_fire", "type": "Byte", "boolean": true},
+        {"offset": "0x134", "name": "scope_responsiveness", "type": "Integer"},
+        {"offset": "0x138", "name": "unknown_138", "type": "Integer"},
+        {"offset": "0x13C", "name": "scope_magnification", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+            {"offset": "0x00", "name": "x", "type": "Float"},
+            {"offset": "0x04", "name": "y", "type": "Float"},
+            {"offset": "0x08", "name": "z", "type": "Float"}
+        ]},
+        {"offset": "0x148", "name": "scope_crosshair", "type": "Struct", "struct_size": "0x08", "nested_fields": [
+            {"offset": "0x00", "name": "x", "type": "Float"},
+            {"offset": "0x04", "name": "y", "type": "Float"}
+        ]},
+        {"offset": "0x150", "name": "unknown_150", "type": "Integer"},
+        {"offset": "0x154", "name": "scope_offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+            {"offset": "0x00", "name": "x", "type": "Float"},
+            {"offset": "0x04", "name": "y", "type": "Float"},
+            {"offset": "0x08", "name": "z", "type": "Float"}
+        ]},
+        {"offset": "0x160", "name": "scope_lens_hides_weapon", "type": "Integer"},
+        {"offset": "0x164", "name": "ergonomics", "type": "Float"},
+        {"offset": "0x168", "name": "unknown_168", "type": "Float"},
+        {"offset": "0x16C", "name": "unknown_16C", "type": "Integer"},
+        {"offset": "0x170", "name": "unknown_170", "type": "Float"},
+        {"offset": "0x174", "name": "unknown_174", "type": "Float"},
+        {"offset": "0x178", "name": "unknown_178", "type": "Float"},
+        {"offset": "0x17C", "name": "unknown_17C", "type": "Float"},
+        {"offset": "0x180", "name": "constrained_aim_leading", "type": "Byte", "boolean": true},
+        {"offset": "0x181", "name": "allow_fpv", "type": "Byte", "boolean": true},
+        {"offset": "0x182", "name": "allow_aiming", "type": "Byte", "boolean": true},
+        {"offset": "0x183", "name": "unknown_183", "type": "Byte", "boolean": true},
+        {"offset": "0x184", "name": "unknown_184", "type": "Integer"},
+        {"offset": "0x188", "name": "unknown_188", "type": "Integer"},
+        {"offset": "0x18C", "name": "unknown_18C", "type": "Integer"},
+        {"offset": "0x190", "name": "crosshair_type", "type": "CrosshairWeaponType"},
+        {"offset": "0x194", "name": "unknown_194", "type": "Integer"},
+        {"offset": "0x198", "name": "unknown_198", "type": "Integer"},
+        {"offset": "0x19C", "name": "alternate_crosshair_type", "type": "CrosshairWeaponType"},
+        {"offset": "0x1A0", "name": "unknown_1A0", "type": "Integer"},
+        {"offset": "0x1A4", "name": "unknown_1A4", "type": "Integer"},
+        {"offset": "0x1A8", "name": "unknown_1A8", "type": "Integer"},
+        {"offset": "0x1AC", "name": "unknown_1AC", "type": "Integer"},
+        {"offset": "0x1B0", "name": "unknown_1B0", "type": "Integer"},
+        {"offset": "0x1B4", "name": "unknown_1B4", "type": "Integer"},
+        {"offset": "0x1B8", "name": "unknown_1B8", "type": "Integer"},
+        {"offset": "0x1BC", "name": "unknown_1BC", "type": "Integer"},
+        {"offset": "0x1C0", "name": "unknown_1C0", "type": "Integer"},
+        {"offset": "0x1C4", "name": "first_person_sight_node", "type": "Integer"},
+        {"offset": "0x1C8", "name": "first_person_optic_attach_node", "type": "Integer"},
+        {"offset": "0x1CC", "name": "auto_drop_ability", "type": "Integer", "enum": "AbilityId"},
+        {"offset": "0x1D0", "name": "should_weapon_scream", "type": "Byte", "boolean": true},
+        {"offset": "0x1D4", "name": "enter_first_person_aim_audio_event", "type": "Integer"},
+        {"offset": "0x1D8", "name": "exit_first_person_aim_audio_event", "type": "Integer"},
+        {"offset": "0x1DC", "name": "first_person_aim_audio_event_node_id", "type": "Integer"},
+        {"offset": "0x1E0", "name": "enter_third_person_aim_audio_event", "type": "Integer"},
+        {"offset": "0x1E4", "name": "exit_third_person_aim_audio_event", "type": "Integer"},
+        {"offset": "0x1E8", "name": "third_person_aim_audio_event_node_id", "type": "Integer"},
+        {"offset": "0x1EC", "name": "fire_mode_changed_audio_event", "type": "Integer"},
+        {"offset": "0x1F0", "name": "on_fire_rounds_remaining_animation_variable", "type": "Integer"},
+        {"offset": "0x1F4", "name": "unknown_1F4", "type": "Integer"},
+        {"offset": "0x1F8", "name": "on_fire_round_effects", "type": "Array[8]", "stride": "0x30", "nested_fields": [
+            {"offset": "0x00", "name": "particle_effect", "type": "Qword"},
+            {"offset": "0x08", "name": "offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x14", "name": "rotation_offset", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]},
+            {"offset": "0x20", "name": "node_id", "type": "Integer"},
+            {"offset": "0x24", "name": "trigger_emit_event", "type": "Integer"},
+            {"offset": "0x28", "name": "link_option", "type": "Integer", "enum": "UnitEffectOrphanStrategy"},
+            {"offset": "0x2C", "name": "flags", "type": "BitfieldGroup", "bit_count": 5, "flatten": true, "fields": [
+                {"bit": 1, "name": "inherit_rotation"},
+                {"bit": 2, "name": "linked"},
+                {"bit": 3, "name": "spawn_on_camera"},
+                {"bit": 4, "name": "unknown_flag_4"},
+                {"bit": 5, "name": "unknown_flag_5"}
+            ]}
+        ]},
+        {"offset": "0x378", "name": "on_fire_round_node_scales", "type": "Array[2]", "stride": "0x10", "nested_fields": [
+            {"offset": "0x00", "name": "node_id", "type": "Integer"},
+            {"offset": "0x04", "name": "scale", "type": "Struct", "struct_size": "0x0C", "nested_fields": [
+                {"offset": "0x00", "name": "x", "type": "Float"},
+                {"offset": "0x04", "name": "y", "type": "Float"},
+                {"offset": "0x08", "name": "z", "type": "Float"}
+            ]}
+        ]},
+        {"offset": "0x398", "name": "on_fire_round_anim_event", "type": "Integer"},
+        {"offset": "0x39C", "name": "on_fire_last_round_event", "type": "Integer"},
+        {"offset": "0x3A0", "name": "on_fire_round_wielder_anim_event", "type": "Integer"},
+        {"offset": "0x3A4", "name": "on_fire_mode_changed_anim_variable", "type": "Integer"},
+        {"offset": "0x3A8", "name": "on_fire_mode_changed_wielder_anim_event", "type": "Integer"},
+        {"offset": "0x3AC", "name": "fire_ability", "type": "Integer", "enum": "AbilityId"},
+        {"offset": "0x3B0", "name": "unknown_3B0", "type": "Integer"},
+        {"offset": "0x3B4", "name": "alternate_fire_ability", "type": "Integer", "enum": "AbilityId"},
+        {"offset": "0x3B8", "name": "infinite_ammo", "type": "Integer"},
+        {"offset": "0x3BC", "name": "weapon_stat_modifiers", "type": "Array[8]", "stride": "0x08", "nested_fields": [
+            {"offset": "0x00", "name": "type", "type": "WeaponStatModifierType"},
+            {"offset": "0x04", "name": "value", "type": "Float"}
+        ]},
+        {"offset": "0x3FC", "name": "unknown_3FC", "type": "Integer"},
+        {"offset": "0x400", "name": "ammo_icon_inner", "type": "Qword"},
+        {"offset": "0x408", "name": "ammo_icon_outer", "type": "Qword"},
+        {"offset": "0x410", "name": "projectile_function_overrides", "type": "Array[8]", "stride": "0x14", "nested_fields": [
+            {"offset": "0x00", "name": "weapon_function_type_filter", "type": "WeaponFunctionType"},
+            {"offset": "0x04", "name": "weapon_function_value_filter", "type": "Integer"},
+            {"offset": "0x08", "name": "fire_single_audio_event", "type": "Integer"},
+            {"offset": "0x0C", "name": "fire_mode", "type": "Integer", "enum": "FireMode"},
+            {"offset": "0x10", "name": "unknown_10", "type": "Integer"}
+        ]},
+        {"offset": "0x4B0", "name": "unknown_4B0", "type": "Integer"},
+        {"offset": "0x4B4", "name": "unknown_4B4", "type": "Integer", "enum": "AbilityId"},
+        {"offset": "0x4B8", "name": "unknown_4B8", "type": "Integer"},
+        {"offset": "0x4BC", "name": "unknown_4BC", "type": "Integer"},
+        {"offset": "0x4C0", "name": "unknown_4C0", "type": "Integer"},
+        {"offset": "0x4C4", "name": "unknown_4C4", "type": "Integer"},
+        {"offset": "0x4C8", "name": "unknown_4C8", "type": "Float"},
+        {"offset": "0x4CC", "name": "unknown_4CC", "type": "Integer"}
+    ]
+}

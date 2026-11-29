@@ -1,0 +1,15 @@
+{
+    "struct_name": "EncounterRampUpComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x64",
+    "entity_names": "UIDComponentData",
+    "payload_trailer": "00000000",
+    "struct_fields": [
+        {"offset": "0x00", "name": "number_of_thresholds", "type": "Integer"},
+        {"offset": "0x04", "name": "thresholds", "type": "Array[8]", "stride": "0x0C", "nested_fields": [
+            {"offset": "0x00", "name": "threshold_points", "type": "Integer"},
+            {"offset": "0x04", "name": "threshold_timer", "type": "Float"},
+            {"offset": "0x08", "name": "number_of_encounters", "type": "Integer"}
+        ]}
+    ]
+}

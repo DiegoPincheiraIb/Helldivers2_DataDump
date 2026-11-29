@@ -1,0 +1,24 @@
+{
+    "struct_name": "WeaponReloadComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x50",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x00", "name": "manual_clearing", "type": "Byte", "boolean": true},
+        {"offset": "0x01", "name": "reload_allow_move", "type": "Byte", "boolean": true},
+        {"offset": "0x02", "name": "unknown_02", "type": "Byte", "boolean": true},
+        {"offset": "0x03", "name": "unknown_03", "type": "Byte", "boolean": true},
+        {"offset": "0x04", "name": "ability_type", "type": "Integer", "enum": "AbilityId"},
+        {"offset": "0x08", "name": "reload_anim_events", "type": "Array[4]", "stride": "0x0C", "nested_fields": [
+            {"offset": "0x00", "name": "type", "type": "WeaponReloadEventType"},
+            {"offset": "0x04", "name": "animation_event_weapon", "type": "Integer"},
+            {"offset": "0x08", "name": "animation_event_wielder", "type": "Integer"}
+        ]},
+        {"offset": "0x38", "name": "duration", "type": "Float"},
+        {"offset": "0x3C", "name": "has_shared_deposit", "type": "Byte", "boolean": true},
+        {"offset": "0x40", "name": "reload_vo_normal", "type": "Integer"},
+        {"offset": "0x44", "name": "reload_vo_lastmag", "type": "Integer"},
+        {"offset": "0x48", "name": "reload_vo_nomags", "type": "Integer"},
+        {"offset": "0x4C", "name": "reload_vo_nomags_no_backpack", "type": "Integer"}
+    ]
+}

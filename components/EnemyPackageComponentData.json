@@ -1,0 +1,13 @@
+{
+    "struct_name": "EnemyPackageComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x20",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x000", "name": "bundle_tag", "type": "Integer"},
+        {"offset": "0x004", "name": "unknown_004", "type": "Integer"},
+        {"offset": "0x008", "name": "package", "type": "Qword"},
+        {"offset": "0x010", "name": "dependant_package", "type": "Qword"},
+        {"offset": "0x018", "name": "audio_resource", "type": "Qword"}
+    ]
+}

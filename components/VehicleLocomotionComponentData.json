@@ -1,0 +1,15 @@
+{
+    "struct_name": "VehicleLocomotionComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x1C",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x00", "name": "spawn_state", "type": "Integer", "enum": "VehicleState"},
+        {"offset": "0x04", "name": "on_migrated_state", "type": "Integer", "enum": "VehicleState"},
+        {"offset": "0x08", "name": "look_at_variable", "type": "Integer"},
+        {"offset": "0x0C", "name": "rotation_audio_source", "type": "Integer"},
+        {"offset": "0x10", "name": "rotation_audio_started", "type": "Integer"},
+        {"offset": "0x14", "name": "rotation_audio_stopped", "type": "Integer"},
+        {"offset": "0x18", "name": "stagger_damage", "type": "Integer"}
+    ]
+}

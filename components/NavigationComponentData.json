@@ -1,0 +1,12 @@
+{
+    "struct_name": "NavigationComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x0C",
+    "entity_names": "UIDComponentData",
+    "payload_trailer": "00000000",
+    "struct_fields": [
+        {"offset": "0x00", "name": "goal_reached_distance", "type": "Float"},
+        {"offset": "0x04", "name": "agent_type", "type": "Integer"},
+        {"offset": "0x08", "name": "agent_radius_override", "type": "Float"}
+    ]
+}

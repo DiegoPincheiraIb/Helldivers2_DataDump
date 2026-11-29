@@ -1,0 +1,20 @@
+{
+    "struct_name": "WaveEncounterTriggerComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x70",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x00", "name": "number_of_waves", "type": "Integer"},
+        {"offset": "0x04", "name": "start_time_between_waves", "type": "Float"},
+        {"offset": "0x08", "name": "end_time_between_waves", "type": "Float"},
+        {"offset": "0x0C", "name": "maximum_time_between_waves", "type": "Float"},
+        {"offset": "0x10", "name": "start_encounter_points_multipliers", "type": "Float[10]"},
+        {"offset": "0x38", "name": "end_encounter_points_multipliers", "type": "Float[10]"},
+        {"offset": "0x60", "name": "spawn_boss", "type": "Byte", "boolean": true},
+        {"offset": "0x61", "name": "unknown_061", "type": "Byte", "boolean": true},
+        {"offset": "0x62", "name": "unknown_062", "type": "Byte", "boolean": true},
+        {"offset": "0x63", "name": "unknown_063", "type": "Byte", "boolean": true},
+        {"offset": "0x64", "name": "boss_frequency", "type": "Integer"},
+        {"offset": "0x68", "name": "target_unit", "type": "Qword"}
+    ]
+}

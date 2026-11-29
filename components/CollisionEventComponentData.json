@@ -1,0 +1,9 @@
+{
+    "struct_name": "CollisionEventComponentData",
+    "format": "keyed_table",
+    "struct_size": "0x20",
+    "entity_names": "UIDComponentData",
+    "struct_fields": [
+        {"offset": "0x00", "name": "actors", "type": "Integer[8]"}
+    ]
+}
